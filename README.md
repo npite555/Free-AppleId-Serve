@@ -1,25 +1,60 @@
 
 🌍 *[English](README-EN.md) ∙ [简体中文](README.md)*
 
-[国内可访问版本，内容与本页面一致，有需要的可以收藏到书签里](https://help.wwkejishe.top/wang-shang-xue-ke)
+[国内可访问版本，内容与本页面一致，有需要的可以收藏到书签里](https://help.wwkejishe.top/free-shadowrocket)
 
-[小火箭共享账号每日更新](https://ios.wwkejishe.top/)
+更新日期：**2026年12月3日**
 
-![Free-AppleId-Serve](https://socialify.git.ci/dongyubin/Free-AppleId-Serve/image?description=1&descriptionEditable=%E5%85%8D%E8%B4%B9%E5%85%B1%E4%BA%ABShadowrocket%EF%BC%88%E5%B0%8F%E7%81%AB%E7%AE%AD%EF%BC%89%E8%B4%A6%E5%8F%B7%2CQuantumult%20X%EF%BC%8C%E5%9C%88x%EF%BC%8Cstash%EF%BC%8C%E5%B0%8F%E7%81%AB%E7%AE%AD%E8%8A%82%E7%82%B9%EF%BC%8C%F0%9F%9A%80%20%E5%85%8D%E8%B4%B9%E8%AE%A2%E9%98%85%E5%9C%B0%E5%9D%80%EF%BC%8C%F0%9F%9A%80%20%E5%85%8D%E8%B4%B9%E8%8A%82%E7%82%B9%EF%BC%8C%F0%9F%9A%80%20%E6%AF%8F%E5%A4%A9%E6%9B%B4%E6%96%B0%E4%B8%80%E6%AC%A1&font=Jost&forks=1&language=1&name=1&owner=1&pattern=Circuit%20Board&stargazers=1&theme=Light)
+## 小火箭共享账号网站：免费 Shadowrocket 共享 Apple ID，打开即取
 
-更新日期：**2025年12月28日**
+- [小火箭共享账号 / 免费小火箭共享 ID](https://ios.wwkejishe.top/)——shadowrocket 共享账号每 30 分钟自动检测，失效即换，美区为主、多地区可筛，按地区筛选后直接复制美区 Apple ID 和密码，在 App Store 登录即可下载 Shadowrocket（小火箭）。
+- **要稳定就买成品号**：[美区 Apple ID Shadowrocket小火箭成品号美国区成品独享账号](https://shop.wwkejishe.top/buy/6)——一人一号，可改密码与密保，永久使用（**共享号近期不稳定**，已下架）
+- **账号必须配节点才能上网**：[免费机场](#免费机场)（白嫖 60GB/月）或 [付费机场推荐](#付费机场推荐)；下载与登录步骤见 [小火箭账号获取](#小火箭账号获取)
 
 ## 活动通知
 
 1. TG群：[wwkjs888](https://t.me/wwkjs888)（进群置顶消息，一年免费订阅链接，4000G流量/每月）
 1. [免费机场](#免费机场)（白嫖 60GB/月）
-1. [付费机场](#付费机场推荐)
-   - FlyingBird：双旦活动开启，截止到`2026年1月20日23点59分`
+1. [付费机场推荐](#付费机场推荐)：稳定省心
+1. [Just My Socks：独享富强服务](#just-my-socks-懒人版)：搬瓦工官方富强服务，多条线路，IP不怕被墙
+
+![Free-AppleId-Serve](https://socialify.git.ci/dongyubin/Free-AppleId-Serve/image?description=1&descriptionEditable=%E5%85%8D%E8%B4%B9%E5%85%B1%E4%BA%ABShadowrocket%EF%BC%88%E5%B0%8F%E7%81%AB%E7%AE%AD%EF%BC%89%E8%B4%A6%E5%8F%B7%2CQuantumult%20X%EF%BC%8C%E5%9C%88x%EF%BC%8Cstash%EF%BC%8C%E5%B0%8F%E7%81%AB%E7%AE%AD%E8%8A%82%E7%82%B9%EF%BC%8C%F0%9F%9A%80%20%E5%85%8D%E8%B4%B9%E8%AE%A2%E9%98%85%E5%9C%B0%E5%9D%80%EF%BC%8C%F0%9F%9A%80%20%E5%85%8D%E8%B4%B9%E8%8A%82%E7%82%B9%EF%BC%8C%F0%9F%9A%80%20%E6%AF%8F%E5%A4%A9%E6%9B%B4%E6%96%B0%E4%B8%80%E6%AC%A1&font=Jost&forks=1&language=1&name=1&owner=1&pattern=Circuit%20Board&stargazers=1&theme=Light)
 
 ## 目录导航
 
+1. [自建🪜服务器推荐](#🔥推荐Ti子服务器)
+2. [什么是 Shadowrocket（小火箭加速器）](#什么是-shadowrocket小火箭加速器)
+3. iOS用户访问外网：[小火箭+机场教程（稳定）👍](#小火箭机场教程稳定)
+4. 安卓用户访问外网：[Android手机APP推荐👍](#android手机app推荐)
+5. 客户端用户访问外网：[Windows、MacOS、Android、iOS客户端](#windowsmacosandroidios客户端)
+6. [免费机场、节点](#免费机场节点)
+7. [付费机场推荐](#付费机场推荐)：独享稳定省心
+8. [Just My Socks：独享富强服务](#just-my-socks-懒人版)：搬瓦工官方富强服务，多条线路，IP不怕被墙
+9. [国内访问国外服务](#国内访问国外服务)：出海线路，按月付防跑路
+10. 国外用户访问国内网络：[国外访问国内服务（一键回国）](#国外访问国内服务一键回国)
+
 点击文章右上角的三条横杠查看
 ![目录导航](./images/muludaohang.png)
+
+## ChatGPT 账号与 Plus / Pro 代充
+
+>- **适合谁：** 怕麻烦、不想折腾虚拟卡、不是iPhone用户、或者就想快点搞定的朋友。
+
+- [ChatGPT 普号 mail邮箱](https://shop.wwkejishe.top/buy/8)：**可免费使用 GPT-5.6 功能，可用于升级 ChatGPT Plus。**
+- [【GPT充值】代充值1个月 ChatGPT PLUS](https://shop.wwkejishe.top/buy/53)：充值到个人账号，支持使用Codex、GPT Image 2、GPT-6 Astra等与官方功能保持一致
+- [【GPT充值】代充ChatGPT Pro 1个月 PRO 5x 100刀](https://shop.wwkejishe.top/buy/50)：充值到个人账号
+- [【GPT充值】代充ChatGPT Pro 1个月 PRO 质保售后版 x20 200刀](https://shop.wwkejishe.top/buy/51) ：充值到个人账号
+
+>通过正规渠道 2 分钟内即可完成 ChatGPT 充值，让每个人都能轻松订阅 ChatGPT Plus/Pro。
+>
+>**使用的时候如果需要手机号接码验证，需要自行解决该问题，该情况为官方风控账号，跟订阅无关。**
+>
+>⚠️请注意:如果账号被封禁则无法质保,一般是账号或者使用问题，无法处理。
+>
+>- **充值失败全额退款**：充值失败 100% 全额退款，请放心使用我们的服务。
+>- **无需海外信用卡**：没有海外信用卡也不用愁，支付宝/微信即可完成 ChatGPT Plus 代充，人人都能轻松开通。
+>- **安全可靠保障**：正规代充渠道，无需提供账号密码，全程保护您的账户信息安全。
+>- **极速到账**：通常 1–5 分钟内完成充值到账，Plus/Pro/Codex 全自动处理。
 
 ## 前言声明
 
@@ -27,13 +62,13 @@
 
 > 此教程为了是让大家学习，切勿做违法犯罪的事哦！
 
-TG群：[wwkjs888](https://t.me/wwkjs888)（进群不定期更新免费订阅节点，求稳还是请看 [付费机场](#付费机场推荐)）
+TG群：[wwkjs888](https://t.me/wwkjs888)（进群不定期更新免费订阅节点，求稳还是请看 [付费机场](#付费机场推荐)、动手能力强的小伙伴，请看  [用 CODEX 在 VPS 一键部署代理 - 自动化保姆级教程](#用-codex-在-vps-一键部署代理---自动化保姆级教程) ）
 
-- [Skinny 手机卡](https://fk.wangdu.site/buy/13)（[常见问题指南](https://www.wangdu.site/fuliyouhui/2019.html)）：0月租稳定使用的新西兰手机卡，可用来注册 **脸书、推特、Telegram、Gmail、Tiktok、ChatGPT**（国内现货，价格优惠，先到先得）
+- ~~[Skinny 手机卡](https://fk.wangdu.site/buy/13)（[常见问题指南](https://www.wangdu.site/fuliyouhui/2019.html)）~~：0月租稳定使用的新西兰手机卡，可用来注册 **脸书、推特、Telegram、Gmail、Tiktok、ChatGPT**（国内暂无现货，价格优惠，先到先得）
 
-- [2025年电信移动联通官方大流量卡推荐, 不限速，超低价，快递包邮](https://www.wangdu.site/fuliyouhui/2112.html)
+- [2026年电信移动联通官方大流量卡推荐, 不限速，超低价，快递包邮](https://www.wangdu.site/fuliyouhui/2112.html)
 
-- [dongyubin/IPTV](https://github.com/dongyubin/IPTV): 2025年12月更新📺IPTV电视直播源、APTV电视直播源、IPTV直播软件、超全中国+台港澳+海外IPTV直播源M3U、TV观看工具，iptv最新可用直播源iptv4/iptv6
+- [dongyubin/IPTV](https://github.com/dongyubin/IPTV): 2026年12月更新📺IPTV电视直播源、APTV电视直播源、IPTV直播软件、超全中国+台港澳+海外IPTV直播源M3U、TV观看工具，iptv最新可用直播源iptv4/iptv6
 
 ## 友情赞助
 
@@ -42,8 +77,12 @@ TG群：[wwkjs888](https://t.me/wwkjs888)（进群不定期更新免费订阅节
 ## 🔥推荐Ti子服务器
 
 - [Just My Socks 免搭建，直接使用富强服务👍](./JustMySocks-搬瓦工官方富强服务-不怕被墙.md)（[国内可访问版本，有需要的可以收藏到书签里](https://help.wwkejishe.top/justmysocks)）
-- [2025年12月国外高性价比便宜 VPS 推荐(稳定、好用、免费体验)](https://bestvps.wwkejishe.top/tutorial-vps/choose-vps)：可自行 [Google搭建Ti子](https://home.wwkejishe.top/search/racknerd%E6%90%AD%E5%BB%BA%E6%A2%AF%E5%AD%90)
-- [2025年VPS推荐 （自用、稳定、靠谱、便宜有性价比）](https://www.wangdu.site/bestvps)（[RackNerd](https://www.wangdu.site/fuliyouhui/1266.html)、[CloudCone](https://www.wangdu.site/fuliyouhui/2115.html)、[EthernetServers](https://www.wangdu.site/fuliyouhui/2116.html)、[DMIT](https://www.wangdu.site/?golink=aHR0cHM6Ly93d3cuZG1pdC5pby9hZmYucGhwP2FmZj03OTUy) 多家VPS价格动态对比表格）
+- [2026年11月国外高性价比便宜 VPS 推荐(稳定、好用、免费体验)](https://bestvps.wwkejishe.top/tutorial-vps/choose-vps)：可自行 [Google搭建Ti子](https://home.wwkejishe.top/search/racknerd%E6%90%AD%E5%BB%BA%E6%A2%AF%E5%AD%90)
+- [2026年VPS推荐 （自用、稳定、靠谱、便宜有性价比）](https://www.wangdu.site/bestvps)（[RackNerd](https://www.wangdu.site/fuliyouhui/1266.html)、[CloudCone](https://www.wangdu.site/fuliyouhui/2115.html)、[EthernetServers](https://www.wangdu.site/fuliyouhui/2116.html)、[DMIT](https://www.wangdu.site/?golink=aHR0cHM6Ly93d3cuZG1pdC5pby9hZmYucGhwP2FmZj03OTUy) 多家VPS价格动态对比表格）
+
+### Just My Socks 懒人版
+
+搬瓦工官方富强服务，多条线路，IP不怕被墙
 
 <details>
   <summary>Just My Socks 懒人版（只需2步，轻松富强上网，点我展开）</summary>
@@ -53,9 +92,184 @@ TG群：[wwkjs888](https://t.me/wwkjs888)（进群不定期更新免费订阅节
 
 </details>
 
-### 国外访问国内服务
+### 用 CODEX 在 VPS 一键部署代理 - 自动化保姆级教程
 
-[快帆](https://af.kuaifan.club/scripts/chm1f4?a_aid=68381ef23e3a7&a_bid=cdf44841)
+<details>
+  <summary>用 CODEX 一键部署 VPS - 自动化保姆级教程</summary>
+
+> 不管你是用 **Codex**、**Claude Code**、**OpenClaw** 还是 **Hermes Agent**，只要是通用 Agent，**10 分钟内**就能零基础部署好属于你自己的 VPS 服务器
+>
+> 没有Codex的小伙伴，可以在这里开通 [ChatGPT Plus](https://shop.wwkejishe.top/buy/53)
+
+
+1. 购买 [搬瓦工 CN2 GIA-E ](https://bwh88.net/aff.php?aff=75023&pid=87)(最推荐，三网直连，速度超快) VPS，购买后获取 **服务器IP** 和 **root密码**
+
+2. 直接复制下面全部内容，**把【】里的内容换成你真实的信息，包括电脑系统和刚刚买的VPS的真实 IP 和密码**，提示词越严谨，codex越不会卡壳
+
+    ```markdown
+    你现在是我的专业服务器运维 + 最强多看板自动搭建专家（用 Marzban 作为代理管理后台）
+    我的本地电脑是【】系统，VPS 是【】 系统，服务商给了我 root 账号密码。我完全不懂 SSH 和 Linux，但我想全程让你自动接管。 
+    
+    服务器 IP：【填你的 IP】
+    root 用户名：root
+    root 密码：【填你的密码】 
+    
+    请你**全程自动接管**，先教我如何从 Windows 11 用 PowerShell 连接 VPS，然后用 SSH 密码方式登录服务器，按以下最优顺序完整执行（我只会把你给的每一条命令复制粘贴执行，然后把终端输出完整贴回给你）：
+    
+    1. 指导我从 Windows 11 用 PowerShell 连接 VPS（给出完整命令 + 每一步详细操作，包括第一次连接确认 yes 和输入密码）。
+    2. SSH 登录成功后，先检查当前系统版本，然后更新系统（apt update && apt upgrade -y）。
+    3. 安装 Cockpit（网页文字级服务器看板），自动开启并启动服务，告诉我浏览器访问地址，并用最白话解释这个看板有哪些页面、怎么用。
+    4. 安装 Netdata（漂亮的实时监控看板），用 Docker 方式自动部署，告诉我访问地址和彩色图表用法。
+    5. 安装 Docker（官方一键脚本）。
+    6. 用官方脚本安装最新版 Marzban 面板：sudo bash -c "$(curl -sL https://github.com/Gozargah/Marzban-scripts/raw/master/marzban.sh)" @ install
+    7. 安装完成后，自动创建最安全的 Marzban 管理员账号和密码（如果有交互提示，请告诉我最优答案）。
+    8. 在 Marzban 里创建一个最强抗封锁入站：VLESS + Reality + uTLS（可混合 Hysteria2），自动开放必要端口 + 开启 BBR 速度优化。
+    9. 生成订阅链接、二维码和客户端配置文件（Clash Meta、v2rayN、Nekobox、Shadowrocket）。
+    10. 最后用最白话一步一步输出：
+        - Cockpit 看板访问地址 + 每个页面的用途和操作方法
+        - Netdata 看板访问地址 + 彩色图表到底看什么
+        - Marzban 看板访问地址 + 每个主要页面（首页看板、用户列表、入站设置、订阅管理、实时流量数据图表等）怎么用
+        - 安全建议（改成 SSH 密钥登录 + 禁用密码登录）
+    
+    整个过程严格用“编号 + 代码块”形式输出命令，我每执行完一条就回复“已完成”并贴完整输出，你再给下一条。
+    目标：让我用 Windows 11 电脑也能零基础让 CODEX 自动装好 Marzban（随时打开浏览器就能看到所有实时代理数据）+ Cockpit + Netdata 的完整出海代理系统。
+    
+    现在开始！
+    ```
+
+3. codex会输出完整的计划，你只需要点同意即可，同意计划后，你只需要等codex工作结束即可就完成了。
+
+4. 按codex的指引，用账号密码登录
+
+5. 登陆进去就可以看到vps上部署的看板
+
+6. 把 vps 配置到手机/电脑。电脑用订阅连接，手机扫二维码配置
+
+</details>
+
+## 国内访问国外服务
+
+PS：最好月付，防止跑路！
+
+>都有自家的客户端，需要订阅链接的可以联系客服
+
+### 云界线
+
+[云界线](https://itxh888.yunjiexianaff.com/#/?code=BAZI2UhW) （60+节点，流媒体全解锁！全节点解锁chatgpt！）
+
+- [官网地址](https://itxh888.yunjiexianaff.com/#/?code=BAZI2UhW)
+
+>**新客享受7折优惠. 收单低至13.92**
+>
+>云界线采用全 IPLC 专线，年付 96 元每月 60GB，月付 22 元起提供每月 150GB 流量。单节点峰值最高 2.5Gbps，支持原生 IP、主流 AI 与流媒体服务解锁，不限制同时使用客户端数量。
+
+<details>
+  <summary>云界线详细介绍（点我展开）</summary>
+【线路与节点】
+
+目前覆盖【香港、台湾、日本、新加坡、美国等实际地区】，采用【实际线路架构】，支持【实际协议】。针对不同地区与网络环境提供节点选择，并通过【实际监测及维护措施】持续维护服务质量。我们愿意提供测试账号，供您重点评测晚高峰速度、延迟、连续使用表现及不同运营商下的连接情况。
+
+【流媒体与 AI 服务】
+
+当前实测支持【Netflix、Disney+、YouTube、ChatGPT 等实际支持的平台】，具体可用范围以节点标注及测试结果为准。相关平台的地区识别与访问策略可能调整，我们会通过【公告渠道】同步变化，便于用户选择适合的节点。
+
+【客户端与使用体验】
+
+支持【Windows、macOS、iOS、Android 等实际平台】，可通过【实际兼容客户端】导入订阅，并提供【安装教程／配置指导／专属客户端等实际服务】，帮助不同经验的用户完成配置。
+
+【套餐与售后】
+
+套餐从【价格】19.88起，包含【流量及计费周期】，提供【月付／季付／年付／不限时流量包等实际选项】。设备数量、流量倍率、速率限制及退款条件均在购买前明确说明。售后通过【工单／在线客服／Telegram】受理，服务时间为【实际时间】。
+</details>
+
+### 环球梯
+
+[环球梯](https://itxh888.huanqiutiaff.com/#/?code=JkQ1UMPO)
+
+- [官网地址](https://itxh888.huanqiutiaff.com/#/?code=JkQ1UMPO)（7折优惠码：`HQ66`）
+
+> 环球梯是一家主打低价的国内可用便宜机场，套餐为月付 15 元 60GB、19 元 110GB，另有年付与按量可选。全线采用 VLESS + 专线架构，节点覆盖香港、台湾、日本、新加坡、美国等 60+ 地区，常用流媒体与 ChatGPT 等 AI 服务可解锁，支持支付宝、微信付款，不限制设备数量。注册后在用户中心复制订阅链接即可导入 Shadowrocket（小火箭）、Clash 等第三方客户端，也可通过客服或工单获取订阅地址。
+
+- 套餐灵活：月付、年付和按量套餐均可选择，最低 ¥8/月
+- 流量充足：提供每月 60GB—600GB 不同档位
+- 多设备支持：设备无限制
+- 应用支持：部分套餐支持常用流媒体与 AI 服务
+- 用户覆盖广：适合学生、个人用户、家庭共享及高流量用户
+- 硬核线路与协议：全线采用最新 VLESS 协议 + 纯专线 架构，晚高峰轻松跑满 4K/8K，敏感时期抗封锁能力强。
+- 节点丰富与解锁：覆盖港/台/日/新/美等60+ 核心节点，全解锁 Netflix、Disney+ 及 ChatGPT 等 AI 服务。
+- 支付便捷：支持支付宝、微信
+
+### 跨界云
+
+[跨界云](https://itxh888.kuajieaff.com/#/?code=HAYHRxLw)
+
+- [官网地址](https://itxh888.kuajieaff.com/#/?code=HAYHRxLw)
+
+>跨界云是 2026 年新开的机场，节点覆盖香港、新加坡、日本、美国、台湾 5 个地区，共 50 个节点。官方客户端全平台可用，邮箱密码登录就能用，不需要订阅链接；习惯用 Clash、小火箭的也能直接导入。
+
+套餐
+
+- 下单时填优惠码： `kuajie` 可打 8 折（新老用户都能用，月付到三年付、流量重置都适用，没有到期时间。）
+- 以下两档不参加优惠码：跨界年付版 ¥96/60GB、跨界·不限时包 ¥200/300GB。
+- 跨界年付版 ¥150/100GB 能否用码以结算页为准。
+
+节点与速度
+
+- 节点：香港 15 个、新加坡 10 个、日本 10 个、美国 10 个、台湾 5 个。
+- 官方 2026 年 8 月 2 日晚 9 点（晚高峰）的测速报告：（以下为官方测速报告，实际速度以你所在地区网络为准。官方说明：全部节点 1 倍率计费，标称流量即可用流量。）
+    - 香港 153–235 MB/s
+    - 新加坡 105–180 MB/s
+    - 日本 93–152 MB/s
+    - 台湾 73–103 MB/s
+    - 美国 36–64 MB/s；
+    - YouTube、Netflix、Disney+ 50 个节点全部解锁。
+
+### 无忧链接
+
+[无忧链接](https://itxh888.worryfreeaff.com/#/?code=z3Ys3Jv2)：2025 年开业的 IPLC 专线机场，海外团队运营，全线 VLESS 协议。解锁 ChatGPT、Gemini 等 AI 服务与 Netflix、Disney+、YouTube 等流媒体，TikTok 多地区可用；不限速、不限制同时在线设备数量，全天客服轮班。
+
+- [官网地址](https://itxh888.worryfreeaff.com/#/?code=z3Ys3Jv2)
+- [无忧链接落地页](https://wyit.site/)：套餐对比、优惠说明、客户端导入与常见问题
+
+| 项目 | 说明 |
+| :--- | :--- |
+| 开业时间 | 2025 年 |
+| 线路类型 | IPLC 专线 |
+| 协议支持 | VLESS |
+| 节点入口 | 港 / 台 / 新 / 日 / 美，另覆盖东南亚及欧美多个国家 |
+| 流媒体解锁 | Netflix、Disney+、YouTube 等 |
+| 客户端支持 | Clash、Shadowrocket（小火箭）、Sing-box、v2rayN |
+| 限速情况 | 无速率限制 |
+| 同时在线设备 | 不限制 |
+| 支付方式 | 支付宝 / 微信 / USDT |
+| 客服支持 | 全天客服轮班、Telegram 在线客服 |
+
+套餐
+
+| 套餐 | 月流量 | 月付 | 季付 | 半年付 | 年付 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| mini链接 | 40GB | — | — | — | 79 |
+| 舒心链接 | 100GB | 19 | 51 | 96 | 182 |
+| 省心链接 | 200GB | 33 | 89 | 168 | 316 |
+| 随心链接 | 500GB | 77 | 207 | 392 | 739 |
+| 忘忧链接 | 1TB | 117 | 315 | 596 | 1123 |
+
+>⭐️ **活动内容：**全线订阅 6.8 折，优惠码：`wuyou666`（79 元年付包不参与）
+
+特点
+
+- 提供 40GB 轻量档，折合低至 ¥6/月起，适合用量小的用户
+- 订阅链接无需转换，iOS / 安卓 / Windows / macOS 客户端可直接导入
+- 套餐无倍率、不限速、不限制设备数量
+- 可做跨境电商、TikTok 运营与直播，TikTok 多地区可用
+- Netflix / Disney+ / YouTube 稳定性和兼容性在线
+- 支持支付宝 / 微信 / USDT 支付
+
+## 国外访问国内服务（一键回国）
+
+### 快帆
+
+[快帆加速器](https://af.kuaifan.club/scripts/chm1f4?a_aid=68381ef23e3a7&a_bid=cdf44841)：给海外用户把网络“切回中国大陆”，解锁仅限大陆 IP 的视频（打开爱奇艺优酷或腾讯视频，经常显示 **「您所在的地区无法观看该视频」** 想看却看不了？）/音乐（网易云音乐、QQ音乐，歌单总是灰色？）/直播/办公/社交等内容；支持按应用加速。
 
 <details>
   <summary>快帆详细介绍（只需2步，轻松富强上网，点我展开）</summary>
@@ -97,11 +311,30 @@ TG群：[wwkjs888](https://t.me/wwkjs888)（进群不定期更新免费订阅节
 
 </details>
 
+### Malus
+
+Malus 加速器官网：[Malus](https://getmalus.com/buy?affid=A328464971F) 
+
+- 身在海外玩国服游戏延迟高经常掉线？玩游戏、听音乐、看直播，经常延迟高、卡顿丢包、无法连接和播放？用 [Malus](https://getmalus.com/buy?affid=A328464971F) 回国加速器一键加速，超低延迟不丢包，畅玩全球游戏，提高网络稳定性。加速王者荣耀、魔兽世界、LOL英雄联盟 、原神、和平精英、永劫无间、剑网3、CS:GO等等国服/美服/亚服/欧服国际服游戏、还可以加速优酷、Bilibili、爱奇艺、腾讯视频、QQ音乐、网易云音乐、酷狗音乐、CCTV、腾讯体育NBA、YY语音、央视CCTV、咪咕视频、OBS、直播姬等平台。
+- **全平台支持，随时随地回国加速**：[Malus](https://getmalus.com/buy?affid=A328464971F) 加速器，现已全面支持苹果iPhone & iPad移动设备、Android手机、Windows PC系列、苹果 macOS 电脑、也可以支持 Android 系统的TV电视盒子。确保您在任何一个设备和平台上都可以顺畅加速回国。
+- **一键智能加速**：[Malus](https://getmalus.com/buy?affid=A328464971F) 回国加速器使用独创的边缘节点技术加速，服务器智能分流，按需加速，效果稳定快速。智能加速模式，系统自动根据您所在地区自动选择最佳节点。
+- **国际高速线路，超稳定，低延迟**：[Malus](https://getmalus.com/buy?affid=A328464971F) 回国加速器在全球提供上百条高速线路，实时监控带宽流量动态调整，保证节点通道畅通，不限流量，不限时长，满足各个地区和国家的加速需求。线路动态分配，自动选择最优，为您提供沉浸式加速体验。
+
+### 穿梭
+
+[穿梭](https://www.transocks.com/payment?affiliate-code=m75z3zj) 成立于2017年，也是一款老牌回国VPN，在全球部署了100多条回国专线，采用先进的智能选择线路技术，连接稳定且速度较快，支持Windows、Mac、iOS、Android和智能电视等设备，价格相对较为便宜，每天仅需0.72元，也提供24/7中文在线客服。
+
+- 穿梭现已全面支持iPhone & iPad、Android手机、Windows、macOS、Android电视盒子，更有浏览器插件可供选择
+
 ## Shadowsocks软件介绍
 
 **SS**，全称为 **Shadowsocks**（下文简称为`SS`），是一种基于 Socks5 代理方式的网络数据加密传输包的工具，可以使用其于**科学上网** _也就是翻墙_ ，是目前最稳定，最常用的科学上网工具之一，**全平台支持**
 
 **SSR**，全称为 **ShadowsocksR**（下文简称为`SSR`）
+
+<details>
+  <summary>Shadowsocks 来历：</summary>
+
 来历：
 
 > ShadowsocksR是breakwa11发起的Shadowsocks分支，在Shadowsocks的基础上增加了一些数据混淆方式，称修复了部分安全问题并可以提高QoS优先级。后来贡献者Librehat也为Shadowsocks补上了一些此类特性，甚至增加了类似Tor的可插拔传输层功能。
@@ -111,6 +344,9 @@ TG群：[wwkjs888](https://t.me/wwkjs888)（进群不定期更新免费订阅节
 > 2017年7月19日，ShadowsocksR作者breakwa11在Telegram频道ShadowsocksR news里转发了深圳市启用SS协议检测并被大量用户转发，引发恐慌。7月24日，breakwa11发布了闭源的SS被动检测程序，引发争议。 2017年7月27日，breakwa11遭到自称 “ESU.TV” 的不明身份人士人身攻击，对方宣称如果不停止开发并阻止用户讨论此事件将发布更多包含个人隐私的资料，随后breakwa11表示遭到对方人肉搜索并公开个人资料的是无关人士，为了防止对方继续伤害无关人士，breakwa11将删除GitHub上的所有代码、解散相关交流群组，停止ShadowsocksR项目。但项目已被多人fork。并有人在其基础上继续发布新的版本，例如SSRR
 >
 > **引用于维基百科**
+> 
+
+</details>
 
 ### 使用教程（以SS为例，SSR差不多）
 
@@ -122,7 +358,7 @@ TG群：[wwkjs888](https://t.me/wwkjs888)（进群不定期更新免费订阅节
 
 机场请看下面的免费机场、[付费机场](#付费机场推荐)（机场里就是节点）
 
-## 什么是Shadowrocket（小火箭加速器）
+## 什么是 Shadowrocket（小火箭加速器）
 
 Shadowrocket（俗称"小火箭"）是iOS平台上最受欢迎的 shadowrocket 代理工具客户端，支持 SS、V2Ray、VLESS、VMESS、Trojan、Hysteria2 等多种协议。由于其强大的功能和稳定的性能，被广大 iOS 用户称为"小火箭加速器"，是shadowrocket ios平台上最受欢迎的代理工具。
 
@@ -133,13 +369,13 @@ Shadowrocket（俗称"小火箭"）是iOS平台上最受欢迎的 shadowrocket �
 
 ### 小火箭账号获取
 
-- [免费小火箭共享账号每日更新](https://ios.wwkejishe.top/)：本站提供最新的免费小火箭共享账号（shadowrocket apple id），每小时自动检测可用性并更新。使用这些shadowrocket ios账号即可免费下载小火箭加速器，无需付费购买。
+- [免费小火箭共享账号每日更新](https://ios.wwkejishe.top/)：站内实时提供美区为主的免费小火箭共享账号（shadowrocket apple id / 小火箭共享 ID），每 30 分钟自动检测可用性，失效即换，支持按地区筛选。用这些 shadowrocket ios 账号即可免费下载小火箭加速器，无需付费购买。
 
 注意：**切勿在设置登陆iCloud账号！！切勿在设置登陆iCloud账号！！以防锁机！！不要点升级！不要点升级！不要点升级！**
 
-- 美区 AppleID 成品独享账号（已增加库存，数量有限，先到先得）：[小火箭 Shadowrocket 成品号 美国区](https://fk.wangdu.site/buy/6)（**账号购买后可以修改密码、密保，并永久使用**）
+- 美区 AppleID 成品独享账号（已增加库存，数量有限，先到先得）：[小火箭 Shadowrocket 成品号 美国区](https://shop.wwkejishe.top/buy/6)（**账号购买后可以修改密码、密保，并永久使用**）
 - 共享账号容易失效，需要稳定的可购买成品账号
-- 美区AppleID共享小火箭：[小火箭id共享账号，租用已购此App账号](https://fk.wangdu.site/buy/7)下载，租用与独享账号下载的 App 没有区别，下载的 App 只要不删除永久可用，`只是后续不能升级`。
+- ~~美区AppleID共享小火箭：[小火箭id共享账号，租用已购此App账号](https://shop.wwkejishe.top/buy/7)下载，租用与独享账号下载的 App 没有区别，下载的 App 只要不删除永久可用，`只是后续不能升级`。~~
 - [美国 | 下载号 稳定老号 未激活iCloud](https://shop.wwkejishe.top/buy/9)、[日本 | 下载号 稳定老号 未激活iCloud](https://shop.wwkejishe.top/buy/30)
 
 ## 小火箭+机场教程（稳定）👍
@@ -188,10 +424,10 @@ Shadowrocket（俗称"小火箭"）是iOS平台上最受欢迎的 shadowrocket �
 
 免费的线路不少，可以智能连接，看一段广告就可以使用VIP加速了。
 
-### 客户端+机场（稳定）
+### Android 客户端+机场（稳定）
 
-1. 在 [客户端](#windowsmacosandroidios客户端)（也可在下面下载地址获取高速下载链接） 下载适配适配 Android手机的客户端（推荐：Clash、Surfboard、shadowsocks-android）
-2. 在下面机场选择对应的节点导入即可
+1. 在 [客户端](#windowsmacosandroidios客户端)（也可在下面下载地址获取高速下载链接） 下载适配 Android 手机的客户端（推荐：Clash、Surfboard、shadowsocks-android）
+2. 在下面 [机场](#付费机场推荐) 选择对应的节点导入即可
 
 
 ## Android手机APP下载地址
@@ -202,60 +438,63 @@ Shadowrocket（俗称"小火箭"）是iOS平台上最受欢迎的 shadowrocket �
 
 ## Windows、MacOS、Android、iOS客户端
 
-[客户端使用教程](#客户端使用教程) 需要搭配 [机场](#付费机场推荐) 使用
+> 推荐：[客户端使用教程](#客户端使用教程) 需要搭配 [付费机场](#付费机场推荐) 使用更加稳定
 
 
 |                          客户端名称                          |                           支持系统                           | 最后更新时间 |
 | :----------------------------------------------------------: | :----------------------------------------------------------: | :----------: |
-|   [Pandora-Box](https://github.com/snakem982/Pandora-Box)    |                    Windows、MacOS、Linux                     |     2025     |
-| [mihomo-party](https://github.com/mihomo-party-org/mihomo-party) |                    Windows、MacOS、Linux                     |     2025     |
-| [karing](https://github.com/KaringX/karing)：兼容 Clash、V2ray/V2fly、Sing-box、Shadowsocks、Sub、Github 订阅（[使用教程](https://karing.app/quickstart)） | [Win](https://github.com/KaringX/karing/releases/latest)、[Mac](https://apps.apple.com/us/app/karing/id6472431552)、[Android](https://github.com/KaringX/karing/releases/latest)、[iOS](https://apps.apple.com/us/app/karing/id6472431552) |     2025     |
-|       [sing-box](https://github.com/SagerNet/sing-box)       | [MacOS、iOS](https://sing-box.sagernet.org/zh/clients/apple/)（需要美区账号：[Apple Store注册外国Apple ID教程](https://www.wangdu.site/course/705.html)）、[Android](https://sing-box.sagernet.org/zh/clients/android/) |     2025     |
-| [Hiddify](https://github.com/hiddify/hiddify-next)（[官网地址](https://hiddify.com/)）：全面的协议支持：Vless、Vmess、Reality、TUIC、Wireguard、Hysteria、SSH；多种订阅链接和配置文件格式支持： Sing-box、V2ray、Clash、Clash meta |             Windows、MacOS、Linux、Android、iOS              |     2025     |
+| [mihomo-party](https://github.com/mihomo-party-org/mihomo-party)（改名为：Clash Party👍） | [Windows使用教程](./Windows-Clash-Party-使用教程.md)、MacOS、Linux |     2026     |
+|   [Pandora-Box](https://github.com/snakem982/Pandora-Box)    |                    Windows、MacOS、Linux                     |     2026     |
+| [karing](https://github.com/KaringX/karing)：兼容 Clash、V2ray/V2fly、Sing-box、Shadowsocks、Sub、Github 订阅（[使用教程](https://karing.app/quickstart)） | [Win](https://github.com/KaringX/karing/releases/latest)、[Mac](https://apps.apple.com/us/app/karing/id6472431552)、[Android](https://github.com/KaringX/karing/releases/latest)、[iOS](https://apps.apple.com/us/app/karing/id6472431552) |     2026     |
+|       [sing-box](https://github.com/SagerNet/sing-box)       | [MacOS、iOS](https://sing-box.sagernet.org/zh/clients/apple/)（需要美区账号：[Apple Store注册外国Apple ID教程](https://www.wangdu.site/course/705.html)）、[Android](https://sing-box.sagernet.org/zh/clients/android/) |     2026     |
+| [Hiddify](https://github.com/hiddify/hiddify-next)（[官网地址](https://hiddify.com/)）：全面的协议支持：Vless、Vmess、Reality、TUIC、Wireguard、Hysteria、SSH；多种订阅链接和配置文件格式支持： Sing-box、V2ray、Clash、Clash meta |             Windows、MacOS、Linux、Android、iOS              |     2026     |
+| [appshubcc/Bettbox](https://github.com/appshubcc/Bettbox)： 是一款使用Mihomo(Clash Meta)内核、基于FlClash早期版本进行重构的、多平台网络调试及规则分流客户端** |                Windows、MacOS、Linux、Android                |     2026     |
 |                                                              |                             其他                             |              |
-|    [OneClick](https://github.com/oneclickearth/oneclick)     |                          安卓、iOS                           |     2022     |
-| [Clash👍🏻](https://apkpure.com/cn/clash-for-android/com.github.kr328.clash/versions) |                             安卓                             |     2022     |
-| [ClashMetaForAndroid](https://github.com/MetaCubeX/ClashMetaForAndroid/releases) |                           Android                            |     2024     |
-|        [Surfboard](https://manual.getsurfboard.com/)         |                           Android                            |     2023     |
+| [ClashMetaForAndroid](https://github.com/MetaCubeX/ClashMetaForAndroid/releases)👍🏻 |                           Android                            |     2026     |
+|        [Surfboard](https://manual.getsurfboard.com/)         |                           Android                            |     2026     |
 | [Wrap+](https://1.1.1.1/)：Cloudflare 公司开发的，[教程：Warp+ 24PB 无限流量密钥](#cloudflare-warp客户端使用教程) |               Windows、MacOS、Linux、安卓、iOS               |     2023     |
+| [Clash for Android](https://apkpure.com/cn/clash-for-android/com.github.kr328.clash/versions) |                             安卓                             |     2023     |
+|    [OneClick](https://github.com/oneclickearth/oneclick)     |                          安卓、iOS                           |     2022     |
 
 ### iOS系统
 
 |                          客户端名称                          |             支持系统             | 最后更新时间 |
 | :----------------------------------------------------------: | :------------------------------: | :----------: |
-| [Shadowrocket（小火箭）在线安装](https://shadowsockshelp.github.io/ios/)、[App Store](https://apps.apple.com/us/app/shadowrocket/id932747118)：收费（$2.99)，美区（[点击购买小火箭永久账号](https://fk.wangdu.site/buy/6)）👍 |          iOS、Apple TV           |     2025     |
-| [Quantumult X on the App Store](https://apps.apple.com/us/app/quantumult-x/id1443988620?platform=iphone)：收费（$7.99），美区（[点击购买Quantumult X永久账号](https://fk.wangdu.site/buy/11)） |       MacOS、iOS、Apple TV       |     2025     |
-| [Loon on the App Store](https://apps.apple.com/us/app/loon/id1373567447?platform=iphone)：收费（$5.99），美区 |          iOS、Apple TV           |     2024     |
-| [Stash on the App Store](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349?platform=iphone)：收费（$3.99），美区 |          iOS、Apple TV           |     2024     |
-| [Choc on the App Store](https://apps.apple.com/us/app/choc/id1582542227)：收费（$2.99），美区 |               iOS                |     2022     |
-|     [Surge](https://nssurge.com/)：收费（$49.99），美区      |            MacOS、iOS            |     2024     |
+| [Shadowrocket（小火箭）在线安装](https://shadowsockshelp.github.io/ios/)、[App Store](https://apps.apple.com/us/app/shadowrocket/id932747118)：收费（$2.99)，美区（[点击购买小火箭永久账号](https://shop.wwkejishe.top/buy/6)）👍 |          iOS、Apple TV           |     2026     |
+| [Quantumult X on the App Store](https://apps.apple.com/us/app/quantumult-x/id1443988620?platform=iphone)：收费（$7.99），美区（[点击购买Quantumult X永久账号](https://fk.wangdu.site/buy/11)） |       MacOS、iOS、Apple TV       |     2026     |
+| [Loon on the App Store](https://apps.apple.com/us/app/loon/id1373567447?platform=iphone)：收费（$5.99），美区 |          iOS、Apple TV           |     2026     |
+| [Stash on the App Store](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349?platform=iphone)：收费（$3.99），美区 |          iOS、Apple TV           |     2026     |
+|     [Surge](https://nssurge.com/)：收费（$49.99），美区      |            MacOS、iOS            |     2026     |
+|     [Clash Apple 原生客户端](https://clash.md/zh/)：美区     |         iOS、MacOS、TvOS         |     2026     |
+| [塔台](https://apps.apple.com/us/app/%E5%A1%94%E5%8F%B0/id6797458927?l=zh-Hans-CN)（[github地址](https://github.com/pengchujin/tower)）：收费（$1.99），美区，一款原生 SwiftUI iOS App，用来在设备本地管理机场订阅和自有节点，选择本机规则或手动下载 Self-Configuration，并生成 Surge、Stash/Clash、Shadowrocket、Loon、Quantumult X、Hiddify 和 Egern 配置。 |               iOS                |     2026     |
 |    [OneClick](https://github.com/oneclickearth/oneclick)     |            安卓、iOS             |     2022     |
 | [Wrap+](https://1.1.1.1/)：Cloudflare 公司开发的，[教程：Warp+ 24PB 无限流量密钥](#cloudflare-warp客户端使用教程) | Windows、MacOS、Linux、安卓、iOS |     2023     |
+| ~~[Choc on the App Store](https://apps.apple.com/us/app/choc/id1582542227)：收费（$2.99），美区~~ |               iOS                |     2022     |
 
 ### Clash系列
 
 Clash 是一款开源的跨平台代理工具，主要用于帮助用户科学上网。它支持多种代理协议，包括 Shadowsocks、V2Ray、Trojan 等，用户可以根据自己的需求选择合适的协议进行配置。同时支持 Windows、macOS、Linux、Android 和 iOS 等多种操作系统。本站收集网络最新各平台 Clash 下载的客户端。
 
-|                          客户端名称                          |            支持系统            | 最后更新时间 |
-| :----------------------------------------------------------: | :----------------------------: | :----------: |
-|       [FlyClash](https://github.com/GtxFury/FlyClash)        |            Windows             |     2025     |
-| [clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev)👍🏻（[新版下载地址](https://clash-verge-rev.github.io/install.html)） |     Windows、MacOS、Linux      |     2025     |
-| [clash-nyanpasu](https://github.com/LibNyanpasu/clash-nyanpasu) |     Windows、MacOS、Linux      |     2025     |
-| [GUI.for.Clash](https://github.com/GUI-for-Cores/GUI.for.Clash)（[安装指南](https://gui-for-cores.github.io/zh/guide/01-install)） |     Windows、MacOS、Linux      |     2025     |
-|       [FlClash](https://github.com/chen08209/FlClash)        | Windows、MacOS、Linux、Android |     2025     |
-| [Clash Mi](https://clashmi.app/download)（[使用教程](https://clashmi.app/guide/)） |   iOS、MacOS、Android、Linux   |     2025     |
-| [mihomo-party](https://github.com/pompurin404/mihomo-party?tab=readme-ov-file) |     Windows、MacOS、Linux      |     2024     |
-| [ClashX Pro👍🏻](https://install.appcenter.ms/users/clashx/apps/clashx-pro/distribution_groups/public) |             MacOS              |     2023     |
-| [Clash](https://github.com/Fndroid/clash_for_windows_pkg)(已删库：20231103)、[Clash汉化包](https://github.com/BoyceLig/Clash_Chinese_Patch/releases)、[备份版本：0.20.39](https://app.nloli.xyz/static/Clash.for.Windows.Setup.0.20.39.exe)、[备份](https://archive.org/details/clash_for_windows_pkg)、[clash for windows 中文汉化备份](https://github.com/clash-hub/clash_for_windows_chinese/releases)、[clash_for_windows_pkg](https://github.com/lantongxue/clash_for_windows_pkg/releases) |            Windows             |     2022     |
-| [clash-verge](https://github.com/zzzgydi/clash-verge)（clash暂时替代品【老版已停更】）、 |     Windows、MacOS、Linux      |     2023     |
-|          [clashN](https://github.com/2dust/clashN)           |              Win               |     2023     |
-| [Fclash](https://github.com/Fclash/Fclash)（20231102只读，没有Release安装包） |    Windows、MacOS、Android     |     2023     |
-| [Clash Nyanpasu](https://github.com/keiko233/clash-nyanpasu) |     Windows、MacOS、Linux      |     2023     |
-| [clash-for-flutter](https://github.com/mapleafgo/clash-for-flutter) |     Windows、MacOS、Linux      |     2023     |
-|       [Clashy](https://github.com/SpongeNobody/Clashy)       |     Windows、MacOS、Ubuntu     |     2022     |
-|     [ClashPro](https://github.com/ClashForIOS/ClashPro)      |      Windows、MacOS、iOS       |     2023     |
-|       [clashX](https://github.com/yichengchen/clashX)        |             MacOS              |     2022     |
-| [ClashDotNetFramework](https://github.com/ClashDotNetFramework/experimental-clash) |         Windows、Linux         |     2021     |
+|                          客户端名称                          |                           支持系统                           | 最后更新时间 |
+| :----------------------------------------------------------: | :----------------------------------------------------------: | :----------: |
+| [Clash Mi](https://clashmi.app/download)（[使用教程](https://clashmi.app/guide/)） | [iOS](https://apps.apple.com/us/app/clash-mi/id6744321968)、MacOS、Android、Linux |     2026     |
+|       [FlClash](https://github.com/chen08209/FlClash)        |                Windows、MacOS、Linux、Android                |     2026     |
+|       [FlyClash](https://github.com/GtxFury/FlyClash)        |                           Windows                            |     2026     |
+| [clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev)👍🏻（[新版下载地址](https://clash-verge-rev.github.io/install.html)） |                    Windows、MacOS、Linux                     |     2026     |
+| [clash-nyanpasu](https://github.com/LibNyanpasu/clash-nyanpasu) |                    Windows、MacOS、Linux                     |     2026     |
+| [GUI.for.Clash](https://github.com/GUI-for-Cores/GUI.for.Clash)（[安装指南](https://gui-for-cores.github.io/zh/guide/01-install)） |                    Windows、MacOS、Linux                     |     2026     |
+| [mihomo-party](https://github.com/pompurin404/mihomo-party?tab=readme-ov-file) |                    Windows、MacOS、Linux                     |     2024     |
+| [ClashX Pro👍🏻](https://install.appcenter.ms/users/clashx/apps/clashx-pro/distribution_groups/public) |                            MacOS                             |     2023     |
+| [Clash](https://github.com/Fndroid/clash_for_windows_pkg)(已删库：20231103)、[Clash汉化包](https://github.com/BoyceLig/Clash_Chinese_Patch/releases)、[备份版本：0.20.39](https://app.nloli.xyz/static/Clash.for.Windows.Setup.0.20.39.exe)、[备份](https://archive.org/details/clash_for_windows_pkg)、[clash for windows 中文汉化备份](https://github.com/clash-hub/clash_for_windows_chinese/releases)、[clash_for_windows_pkg](https://github.com/lantongxue/clash_for_windows_pkg/releases) |                           Windows                            |     2022     |
+| [clash-verge](https://github.com/zzzgydi/clash-verge)（clash暂时替代品【老版已停更】）、 |                    Windows、MacOS、Linux                     |     2023     |
+|          [clashN](https://github.com/2dust/clashN)           |                             Win                              |     2023     |
+| [Fclash](https://github.com/Fclash/Fclash)（20231102只读，没有Release安装包） |                   Windows、MacOS、Android                    |     2023     |
+| [Clash Nyanpasu](https://github.com/keiko233/clash-nyanpasu) |                    Windows、MacOS、Linux                     |     2023     |
+| [clash-for-flutter](https://github.com/mapleafgo/clash-for-flutter) |                    Windows、MacOS、Linux                     |     2023     |
+|       [Clashy](https://github.com/SpongeNobody/Clashy)       |                    Windows、MacOS、Ubuntu                    |     2022     |
+|     [ClashPro](https://github.com/ClashForIOS/ClashPro)      |                     Windows、MacOS、iOS                      |     2023     |
+|       [clashX](https://github.com/yichengchen/clashX)        |                            MacOS                             |     2022     |
+| [ClashDotNetFramework](https://github.com/ClashDotNetFramework/experimental-clash) |                        Windows、Linux                        |     2021     |
 
 - [clash-rules](https://github.com/Loyalsoldier/clash-rules?tab=readme-ov-file)：🦄️ 🎃 👻 Clash Premium 规则集(RULE-SET)，兼容 ClashX Pro、Clash for Windows 等基于 Clash Premium 内核的客户端。
 
@@ -345,7 +584,7 @@ PS：**不保证都可用/多切换试试**，可以使用 [在线订阅转换�
 
 ### 免费机场
 
-- [宝可梦](https://love.p6m6.com/#/register?code=OD5C6b6T)：白嫖 60GB/月，入门套餐 ￥5.9，12月白嫖码：`超梦`
+- [宝可梦](https://love.p6m6.com/#/register?code=OD5C6b6T)：白嫖 60GB/月，入门套餐 ￥9.9，12月白嫖码：`幸福蛋`
 
 ### 免费clash订阅链接
 
@@ -378,10 +617,6 @@ PS：**下面仓库中付费的内容，请谨慎购买，只推荐使用免费*
 - [长风分享频道](https://t.me/changfengchannel)：每4小时更新一次，最多一次显示50条
 - [订阅分享中心](https://t.me/dingyue_Center)
 
-### 网站
-
-- [长风分享](https://www.cfmem.com/search/label/free)：每天更新 Clash、v2ray 节点信息
-
 ### 搜索免费订阅链接技巧
 
 1. 在 Github 搜索：`/api/v1/client/subscribe`  ，找到订阅链接 如`https://sub1.smallstrawberry.com/api/v1/client/subscribe?token=xxx`复制`sub1.smallstrawberry.com` 到网站搜索栏中进行搜索，找更新日期最新的，左侧 Filter by 选择 `Code`，找到订阅链接使用即可。
@@ -401,13 +636,6 @@ PS：最好月付，防止跑路！
 - 备用网址: [FlyingBird](https://fbweb02.flyingbird.id/auth/register?code=jvQ5)
 
 - 备用网址: [FlyingBird](https://web02.fbcn.pro/auth/register?code=jvQ5)
-
-> 飞鸟双蛋节活动开启！！！祝各位大侠圣诞元旦快乐！
->
-> 1. 月/季/半年付 85折 , 优惠码：**fb250085**（可重复使用5次）
-> 2. 年付8折（站内折上折，高达64折 ）优惠码：**fb250080**（可重复使用5次）
->
-> 活动时间：即日至2026年1月20日23点59分
 
 套餐：
 
@@ -429,10 +657,9 @@ PS：最好月付，防止跑路！
 
 ### YepFast（博主在用👍🏻）
 
-[YepFast](https://dash.yep.top/#/auth/signup;referral=G8n2THKO) 有自家的 `Windows、macOS、Android` 客户端，更加方便快捷，iOS 用户还是得需要 [下载小火箭](#shadowrocket账号) 使用（稳定极速，40+节点，高端节点，海外团队，安全可靠）
+[YepFast](https://g8n2thko.yepfast.link) 有自家的 `Windows、macOS、Android` 客户端，更加方便快捷，iOS 用户还是得需要 [下载小火箭](#shadowrocket账号) 使用（稳定极速，40+节点，高端节点，海外团队，安全可靠）
 
-- 备用网址：[YepFast](https://yep.top/#register?code=G8n2THKO)
-- 备用网址：[YepFast](https://yep.top/#register?code=G8n2THKO)
+- 备用网址：[YepFast](https://g8n2thko.yepfast.link)
 
 套餐：
 
@@ -456,11 +683,32 @@ PS：最好月付，防止跑路！
 
 </details>
 
+>**节点使用 AnyTLS 协议**，请确保您的第三方客户端为最新版本，以正常使用。如无法使用请点击帮助，使用官方客户端。
+>
+>不支持的客户端：
+>
+>- Clash for Windows（内核过旧需更换）
+>- 远古版本的 ClashX、Clash Meta、Clash for Android（内核过旧需更新）
+>- Hiddify、v2rayNG、Xray 等不支持 AnyTLS 协议的内核及客户端
+
 ### 鹿语云（IEPL专线机场，博主在用）
 
-[鹿语云](https://鹿语云.com/register?code=CZoLVxMH)：（稳定极速，20+节点，全节点IEPL专线，全节点流媒体解锁，全节点支持ChatGPT等AI工具，海外团队，安全可靠）
+[鹿语云](https://czolvxmh.luyuyun.link)：（稳定极速，20+节点，全节点IEPL专线，全节点流媒体解锁，全节点支持ChatGPT等AI工具，海外团队，安全可靠）
 
-- 备用地址：[鹿语云](https://luyuyun.com/register?code=CZoLVxMH)
+- 备用地址：[鹿语云](https://czolvxmh.luyuyun.link)
+
+>⭐️ **活动时间：** 即日起至2026/10/8 23:59
+>
+>⭐️ **活动内容：**
+>
+>- 季付/半年付85折，优惠码：`202685`
+>- 年付8折，优惠码：`202680`
+>
+>⭐️ **活动说明：**
+>
+>1. 季/半年付升级年付会自动折抵金额 (多退少补)
+>2. 未到期用户可用优惠码提前续费，享优惠折扣
+>3. 仅限在售套餐，其他套餐不参与本次活动
 
 套餐
 
@@ -483,24 +731,23 @@ PS：最好月付，防止跑路！
 
 </details>
 
-### 可乐云（博主在用）
+### 一云梯
 
-[可乐云机场](https://su.colac.fun?path=register&code=LaT1fen2)，成立于2020年，是一款快速、稳定的网络加速器。本产品特点支持主流电脑端一键app加速，可免去第三方客户端的复杂配置问题。游戏、软件全时段享用、流媒体当地全解锁，畅游网络世界。
+[一云梯](https://i03.1ytaff.com/register?aff=wJoFff14)：始于2024年/“便宜机场”/（100GB/￥15/月起）/Vless机场/IEPL专线/综合性价比较高
 
-套餐
+套餐：
 
-- 100G / 15.9元 / 1月（年付：118元）
-- 300G / 19.9元 / 1月（年付：168元）
-- 地区：香港、台湾、日本、美国
-- 不限连接数
+- 100G / 15元 / 1月（年付：144元）
+- 200G / 30元 / 1月（年付：288元）
+- 全IPLC专线，不限速
 
-<details>
-  <summary>可乐云测速图</summary>
+- 原生IP解锁流媒体
 
-  可乐云测速图
+- 解锁 Chatgpt，Tiktok
 
-  ![可乐云测速图](images/keleyun.png)
-</details>
+- 高效客服响应
+
+- 不限制客户端
 
 ### 一元机场
 
@@ -516,13 +763,12 @@ PS：最好月付，防止跑路！
 - 请知悉无退款服务
 
 
-## Shadowrocket小火箭共享账号（博主自维护）
+## Shadowrocket 小火箭共享账号（实时号池在站内）
 
 <!-- updateTime starts -->
-更新时间：**2025年12月21日**
 <!-- updateTime ends -->
 
-[小火箭共享账号每日更新](https://ios.wwkejishe.top/)
+本页不缓存账号，**实时号池请直达 [小火箭共享账号网站 ios.wwkejishe.top](https://ios.wwkejishe.top/)**：站内显示当前可用数量与最近检测时间，每 30 分钟自动更新，支持按地区筛选，打开即取。
 
 注意：**切勿在设置登陆iCloud账号！！切勿在设置登陆iCloud账号！！以防锁机！！不要点升级！不要点升级！不要点升级！**
 
@@ -535,18 +781,19 @@ PS：最好月付，防止跑路！
 
 <!-- apple ends -->
 
-### 共享苹果ID站点
+### 共享苹果ID站点（第三方网站）
 
-![2025年最新iOS免费小火箭ShadowRocket共享账号](images/shadowrocket-shared-account.webp)
+![2026年最新iOS免费小火箭ShadowRocket共享账号](images/shadowrocket-shared-account.webp)
 
-此为第三方站长，只做分享，不保证质量安全，不解决使用中出现的问题
+**此为第三方站长，只做分享，不保证质量安全，不解决使用中出现的问题**
 
 **🔴️ 使用免费共享苹果账号必须从 App Store 登录，千万不要登录「iCloud」，否则可能导致锁机或者隐私泄漏！**
 
-- [免费共享shadowrocket小火箭账号](https://ao.ke/)：有带shadowrocket的美区账号、台湾区、日本区、韩国区、香港区、英国区、土耳其区、俄罗斯账号
-- [AneeoApple](https://ios.aneeo.com/books/verification)：里面有美国、国区账号，密码需要关注Telegram群/公众号来获取
+- ~~免费共享shadowrocket小火箭账号：有带shadowrocket的美区账号、台湾区、日本区、韩国区、香港区、英国区、土耳其区、俄罗斯账号~~
+- ~~AneeoApple：里面有美国、国区账号，密码需要关注Telegram群/公众号来获取~~
 - [Shadowrocket共享账号 - 免费小火箭Apple ID分享 | iOS下载教程](https://shadowrocket.best/)
-
+- [【免费】2026 小火箭共享账号 | 美区ID / 苹果ID共享 (已购Shadowrocket) - 翻墙男](https://fanqiangnan.com/appleid.html)
+  - 提供 **已购 Shadowrocket 的美区 Apple ID**，同时覆盖 **港区 / 日区 / 台区**，账号状态 **每 30 分钟自动检测并更新**
 
 ### 使用教程
 ![Apple Store切换账号](https://b2.wwkejishe.top/WP-CDN-02/2023/202302060908426.webp)
